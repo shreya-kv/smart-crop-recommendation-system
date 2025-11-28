@@ -1,0 +1,83 @@
+name,phone,location,N_category,P_category,K_category,temp_c,humidity_pct,ph,rainfall_mm,crop,soil_type,season,water_requirement,root_depth
+RAVEENA KUMARI,9829841493,Bengaluru,Low,Low,Medium,0.0,0.0,4.0,0.0,pomegranate,Black,Kharif,,
+RAVEENA KUMARI,9829841493,Bengaluru,Low,Low,Low,0.0,0.0,4.0,0.0,pomegranate,Black,Kharif,,
+RAVEENA KUMARI,9829841493,Bengaluru,Low,Medium,Low,0.0,0.0,4.0,0.0,pomegranate,Black,Kharif,,
+RAVEENA KUMARI,9829841493,Bengaluru,Medium,High,Low,0.0,0.0,4.0,0.0,pomegranate,Mixed,Kharif,Medium,Kharif
+RAVEENA KUMARI,9829841493,Bengaluru,Low,Medium,Medium,0.0,0.0,4.0,0.0,pomegranate,Black,Rabi,Low,Rabi
+RAVEENA KUMARI,9829841493,Bengaluru,Medium,Low,High,0.0,0.0,4.9,0.0,pomegranate,Black,Rabi,Low,Kharif
+RAVEENA KUMARI,9829841493,Bengaluru,Low,Medium,High,0.0,0.0,4.9,0.0,pomegranate,Red,Kharif,Low,Deep
+RAVEENA KUMARI,9829841493,Bengaluru,Low,Medium,High,0.0,0.0,4.9,0.0,pomegranate,Black,Rabi,Low,Medium
+RAVEENA KUMARI,9829841493,Bengaluru,Low,Medium,High,0.0,0.0,4.9,0.0,pomegranate,Black,Kharif,Medium,Shallow
+RAVEENA KUMARI,9829841493,Bengaluru,Low,Medium,Low,0.0,0.0,4.9,0.0,pomegranate,Clay,Rabi,Medium,Shallow
+RAVEENA KUMARI,9829841493,Bengaluru,Medium,Low,Medium,0.0,0.0,4.9,0.0,pomegranate,Lateritic,Rabi,Low,Shallow
+RAVEENA KUMARI,9829841493,Bengaluru,Low,Medium,Medium,0.0,0.0,4.9,0.0,pomegranate,Light alluvial,Rabi,Low,Shallow
+RAVEENA KUMARI,9829841493,Bengaluru,Low,Medium,Medium,0.0,0.0,4.0,0.0,pomegranate,Loam,Kharif,Low,Shallow
+kavya,2233445566,mumbai,Low,Medium,Low,0.0,0.0,3.5,0.0,pomegranate,Red soil,Rabi,Medium,Medium
+jiya,2233445566,mumbai,High,Medium,Low,28.79,65.0,3.5,0.0,onion,Alluvial,Zaid,Low,Medium
+shami,1122445566,pune,Medium,Low,Low,29.16,46.0,5.0,0.0,groundnut,Sandy loam,Kharif,Low,Shallow
+shami,1122445566,pune,Low,Medium,Low,29.16,46.0,5.0,0.0,groundnut,Deep loamy,Rabi,Low,Medium
+shami,1122445566,pune,Low,Medium,High,24.62,67.0,5.0,0.0,onion,Loam,Kharif,Low,Medium
+shami,1122445566,pune,Low,Medium,High,24.62,67.0,5.0,0.0,onion,Light loam,Kharif,Low,Medium
+Barbara,7338365731,Bangalore,Low,Medium,Medium,22.62,81.0,5.3,6.48,potato,Alluvial,Kharif,Low,Medium
+Barbara,7338365731,Bangalore,Low,Low,Low,20.92,90.0,5.3,5.79,potato,Loamy,Kharif,Low,Medium
+Barbara,7338365731,Bangalore,Low,Medium,Low,26.92,63.0,5.3,0.0,potato,Light loam,Kharif,Low,Medium
+Barbara,7338365731,Bangalore,Low,Low,Medium,25.0,60.0,5.3,0.0,onion,Light loam,Rabi,Low,Shallow
+Barbara,7338365731,Bangalore,Medium,Medium,Medium,27.68,51.0,5.3,0.0,groundnut,Light alluvial,Kharif,High,Medium
+Barbara,7338365731,Bangalore,Medium,Medium,Medium,27.63,65.0,5.3,0.0,onion,Alluvial,Kharif,High,Medium
+Barbara,7338365731,Bangalore,Medium,Medium,Medium,22.47,87.0,6.6,0.0,onion,Loam,Rabi,Medium,Medium
+Barbara,7338365731,Bangalore,Medium,Medium,Medium,22.08,93.0,6.6,0.0,onion,Loam,Rabi,Medium,Medium
+Barbara,7338365731,Bangalore,Medium,Medium,Medium,27.53,69.0,6.6,0.0,onion,Loam,Rabi,Medium,Medium
+Olivia,2635273893,Mangalore,Low,Medium,Medium,31.48,70.0,7.8,0.0,onion,Alluvial,Kharif,Medium,Medium
+Anicat,7856223316,Bihar,Medium,High,Medium,12.84,63.0,3.6,0.0,onion,Lateritic,Kharif,Medium,Medium
+Namitha,6677435801,Chennai,Low,Low,Medium,27.76,85.0,5.1,0.0,potato,Clay,Zaid,Low,Medium
+Namitha,6677435801,Chennai,Medium,Medium,Medium,28.64,86.0,5.1,0.0,potato,Loam,Rabi,Medium,Medium
+shyam,9856423789,chandigarh,Low,Low,Medium,29.24,38.0,6.0,0.0,groundnut,Light loam,Kharif
+rita,9874563210,chennai,Low,Medium,Medium,24.99,94.0,5.0,0.51,rice,Deep loam,Kharif
+jeet,8796352410,punjab,Low,Low,Low,34.44,15.0,7.5,0.0,bajra,Deep loamy,Kharif
+Raveena Rajhans,8764147668,bengaluru,Low,Medium,Low,21.8,89.0,5.0,0.0,spinach,Deep loamy,Kharif
+ramu,8956231470,shillong,High,Medium,Low,15.16,89.0,6.0,0.0,tomato,Loam,Kharif
+Barbara,7338365731,Bangalore,Medium,Medium,Low,21.62,92.0,5.3,0.0,spinach,alluvial,Kharif
+Navdeep,4327855144,Kolkata,Medium,Low,Low,32.97,43.0,3.1,0.0,groundnut,alluvial,Kharif
+Navdeep,4327855144,Kolkata,Low,Medium,Low,32.97,43.0,3.1,0.0,groundnut,alluvial,Kharif
+Lalitha,9845996623,Chennai,Low,Medium,Medium,30.99,79.0,7.3,0.0,spinach,loam,Rabi
+Lalitha,9845996623,Chennai,Low,Medium,Medium,30.99,79.0,7.3,0.0,spinach,loam,Rabi
+Sarala,9877321203,Bangalore,Medium,Medium,Medium,26.6,74.0,3.4,0.0,rice,alluvial,Kharif
+Sara,09877321207,Mumbai,Medium,Low,High,25.99,89.0,7.3,1.3,mungbean,loam,Rabi
+Sara,09877321207,Mumbai,Medium,Low,High,25.99,89.0,6.1,1.3,banana,loam,Rabi
+Samay,07865331421,Bangalore,Low,Medium,Medium,24.93,66.0,5.9,0.0,brinjal,loam,Kharif
+Samay,07865331421,Bangalore,Low,Medium,Medium,24.93,66.0,5.9,0.0,brinjal,loam,Kharif
+Samay,07865331421,Bangalore,Low,Medium,Medium,24.93,66.0,5.9,0.0,brinjal,loam,Kharif
+Samay,7865331421,Bangalore,Low,Medium,Medium,24.5,68.0,5.9,0.0,brinjal,loam,Kharif
+Samay,7865331421,Bangalore,Low,Medium,Medium,24.5,68.0,5.9,0.0,brinjal,loam,Kharif
+Pranav,06558912145,Chennai,Medium,High,Medium,29.4,83.0,6.1,0.0,pomegranate,loam,Kharif
+Pranav,6558912145,Chennai,Medium,High,Medium,29.4,83.0,6.1,0.0,pomegranate,loam,Kharif
+Srujan,7863214421,Bangalore,Low,Medium,Medium,23.67,75.0,6.5,0.0,mungbean,alluvial,Rabi
+Sandeep,7754365991,lucknow,Medium,Medium,Low,24.99,88.0,6.8,0.0,jute,alluvial,Rabi
+Sandeep,7754365991,lucknow,Medium,Medium,Low,24.99,88.0,6.8,0.0,jute,alluvial,Rabi
+Aman,6545768812,Mysuru,High,Medium,Medium,28.0,57.0,6.8,0.0,sorghum,clay,Kharif
+Isha,7675443221,Raichur,Medium,Low,Medium,29.76,47.0,7.2,0.0,cotton,black,Kharif
+Yashna,6654322719,Thrissur,Medium,Medium,High,30.18,61.0,5.5,0.0,pomegranate,lateritic,Kharif
+Yashna,6654322719,Thrissur,Medium,Medium,High,30.18,61.0,5.5,0.0,pomegranate,lateritic,Kharif
+Parineeth,08746029215,Burdwan,High,Medium,Medium,25.0,60.0,6.4,0.0,brinjal,alluvial,Kharif
+Parineeth,8746029215,Burdwan,High,Medium,Medium,25.0,60.0,6.4,0.0,brinjal,alluvial,Kharif
+Bharti,6783472348,Kanpur,Medium,High,Medium,24.87,77.0,7.5,0.0,cotton,alluvial,Kharif
+Nandan,09035532161,Dibrugarh,High,Medium,High,24.03,94.0,5.8,0.0,brinjal,alluvial,Kharif
+Nandan,9035532161,Dibrugarh,High,Medium,High,24.03,94.0,5.8,0.0,brinjal,alluvial,Kharif
+Puja,08794122174,Indore,Medium,High,High,23.1,88.0,7.4,0.0,chickpea,black,Rabi
+Puja,8794122174,Indore,Medium,High,High,23.1,88.0,7.4,0.0,chickpea,black,Rabi
+Harmanpreet,6752014432,Barmer,Low,Low,Medium,32.04,10.0,8.0,0.0,sunflower,sandy_loam,Kharif
+Harmanpreet,6752014432,Barmer,Low,Low,Medium,32.04,10.0,8.0,0.0,sunflower,sandy_loam,Kharif
+Harmanpreet,6752014432,Barmer,Low,Low,Medium,31.08,11.0,8.0,0.0,sunflower,sandy_loam,Kharif
+Eshwarappa,2672921561,Udupi,Medium,Low,High,26.17,79.0,5.8,0.0,mungbean,lateritic,Kharif
+Ramesh Kumar,09876543210,Patna,High,Medium,High,21.96,60.0,6.5,0.0,groundnut,alluvial,Kharif
+Ramesh Kumar,09876543210,Patna,High,Medium,High,21.96,60.0,6.5,0.0,groundnut,alluvial,Kharif
+Ramesh Kumar,09876543210,Patna,High,Medium,High,20.96,68.0,6.5,0.0,blackgram,alluvial,Kharif
+Ramesh Kumar,9876543210,Patna,High,Medium,High,20.96,68.0,6.5,0.0,blackgram,alluvial,Kharif
+Ramya,06745529815,Bengaluru,Low,Medium,High,23.77,57.0,6.5,0.0,pomegranate,red,Kharif
+Ramya,06745529815,Bengaluru,Low,Medium,High,23.77,57.0,6.5,0.0,pomegranate,red,Kharif
+Arpita Sen,07331675791,Siliguri,High,High,Medium,26.41,44.0,5.5,0.0,pomegranate,alluvial,Kharif
+Arpita Sen,7331675791,Siliguri,High,High,Medium,26.41,44.0,5.5,0.0,pomegranate,alluvial,Kharif
+Arpita Sen,7331675791,Siliguri,High,High,Medium,26.41,44.0,5.5,0.0,pomegranate,alluvial,Kharif
+Deepak Kumar,09098366612,Patna,Medium,Medium,Low,26.96,41.0,7.6,0.0,groundnut,alluvial,Kharif
+Deepak Kumar,09098366612,Patna,Medium,Medium,Low,26.96,41.0,7.6,0.0,groundnut,alluvial,Kharif
+Deepak Kumar,9098366612,Patna,Medium,Medium,Low,26.96,41.0,7.6,0.0,groundnut,alluvial,Kharif
